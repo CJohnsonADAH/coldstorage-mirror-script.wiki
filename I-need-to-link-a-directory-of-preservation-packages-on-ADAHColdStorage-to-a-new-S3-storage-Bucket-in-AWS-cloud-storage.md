@@ -1,4 +1,4 @@
-In AWS S3 cloud storage, digital content is organized into groups called "Buckets." Each Bucket contains a group of zero, one or more "Objects." For our purposes, each "Object" in a bucket will be one [zipped preservation package](zipped-preservation-package); each Bucket represents one or more directories of preserved digital content on `ADAHColdStorage`.
+In AWS S3 cloud storage, digital content is organized into groups called ["Buckets."](buckets) Each [Bucket](buckets) contains a group of zero, one or more "Objects." For our purposes, each "Object" in a bucket will be one [zipped preservation package](zipped-preservation-package); each Bucket represents one or more directories of preserved digital content on `ADAHColdStorage`.
 
 If you are preserving a new collection of digitized content to AWS cloud storage, you may need to create a new Bucket to hold it, and to link that bucket to the directory on `ADAHColdStorage` where your preservation packages are stored. Here's how you do that:
 
