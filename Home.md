@@ -11,7 +11,7 @@
 * `coldstorage to cloud`, `coldstorage in cloud`, `coldstorage vs cloud`, `coldstorage bucket`, etc. -- tools for transmitting copies of preservation packages for long-term preservation in AWS cloud storage, using the Glacier-Deep Archive storage class.
 
 ### I need to... ###
-
+* [I need to check the version of the coldstorage script that I am using][]
 * [I need to link a directory of preservation packages on ADAHColdStorage to a new S3 storage bucket in AWS cloud storage][]
 
 [I need to link a directory of preservation packages on ADAHColdStorage to a new S3 storage bucket in AWS cloud storage]: i-need-to-link-a-directory-of-preservation-packages-on-adahcoldstorage-to-a-new-s3-storage-bucket-in-aws-cloud-storage
