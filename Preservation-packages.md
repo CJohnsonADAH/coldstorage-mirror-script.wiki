@@ -10,3 +10,11 @@ Some directories are recognized as bundles automatically, if the name of the dir
 Directories that do not match that naming convention can be marked as a bundle by the presence of an `index.html` file in the directory. You can use the `coldstorage bundle` command to create the needed `index.html` file.
 
     coldstorage bundle -Items \\ADAHColdStorage\Digitization\Masters\Digitized_newspapers\Wetumpka_Herald\2009
+
+
+### Stages of preserving digital content: ###
+
+1. One or more files are **[bundled](bundled) into [preservation packages](preservation-packages)**.
+2. Preservation packages are **enclosed within [BagIt-formatted bags](bagged-packages)**.
+3. [Bagged packages](bagged-packages) are **provided with a manifest for packaging as a LOCKSS Archival Unit (AU)**.
+4. [Bagged packages](bagged-packages) are **compressed into zipped preservation packages**.
