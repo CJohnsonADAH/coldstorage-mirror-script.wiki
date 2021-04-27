@@ -1,6 +1,19 @@
 Objects in AWS S3 cloud storage are organized into **Buckets**. Buckets are roughly comparable to Folders on a PC file system: each Bucket is a named container which contains zero, one or many digital Objects.
 
-In the ADAH digital content preservation plan, each Bucket represents a portion of our `ElectronicRecords` or `Digitization` collections. Buckets contain [zipped preservation packages](zipped-preservation-package), which are preserved using the S3 Glacier-Deep Archive class.
+In the ADAH digital content preservation plan, each Bucket represents a portion of our `ElectronicRecords` or `Digitization` collections. Buckets contain [zipped preservation packages](zipped-preservation-package), which are preserved using the S3 Glacier-Deep Archive class. Buckets for `ElectronicRecords` are named based on the stage of processing which are preserved in them:
+
+* `er-collections-unprocessed`
+* `er-collections-processed`
+
+Buckets for `Digitization` preservation packages are named based on locations within the Digital Assets preservation directory which are preserved in them:
+
+* `da-masters-digitized-newspapers-title-wetumpka-herald`
+* `da-masters-digitized-newspapers-title-wilcox-progressive-era`
+* `da-masters-q-numbers-altered`
+* `da-masters-q-numbers-master`
+* `da-masters-supreme-court`
+* `da-masters-wpa`
+* `da-masters-wwi-cards`
 
 ### References ###
 
