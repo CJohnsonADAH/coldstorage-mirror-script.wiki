@@ -2,7 +2,7 @@ Preservation packages are prepared for preservation in [AWS cloud storage](aws-c
 
 Stages of preserving digital content:
 
-1. One or more files are **bundled into preservation packages**.
-2. Preservation packages are **enclosed within BagIt-formatted bags**.
-3. Bagged packages are **provided with a manifest for packaging as a LOCKSS Archival Unit (AU)**.
-4. Bagged packages are **compressed into zipped preservation packages**.
+1. One or more files are **[bundled](bundled) into [preservation packages](preservation-packages)**.
+2. Preservation packages are **enclosed within [BagIt-formatted bags](bagged-packages)**.
+3. [Bagged packages](bagged-packages) are **provided with a manifest for packaging as a LOCKSS Archival Unit (AU)**.
+4. [Bagged packages](bagged-packages) are **compressed into zipped preservation packages**.
