@@ -2,6 +2,11 @@ Use the **`coldstorage to cloud`** command to upload [zipped preservation packag
 
 ### Usage ###
 
+~~~
+coldstorage to cloud -Items PATH1 [PATH2]... [-WhatIf]
+coldstorage to cloud -Diff -Items CONTAINER1 [CONTAINER2]... [-WhatIf]
+~~~
+
 #### Direct uploads: ####
 
 ~~~
@@ -15,12 +20,24 @@ Use the optional `-WhatIf` switch to perform a What-If dry run -- i.e., to show 
 #### Differential uploads (upload files not yet uploaded): ####
 
 ~~~
-coldstorage to cloud -Diff -Items PATH1 [PATH2]... [-WhatIf]
+coldstorage to cloud -Diff -Items CONTAINER1 [CONTAINER2]... [-WhatIf]
 ~~~
 
-The **PATH1**, **PATH2**, etc. parameters **SHOULD** be file-system paths to one or more directories containing the ZIP archives of [zipped preservation packages]. The command will compare the current contents of each directory to the contents of the AWS [bucket] corresponding to that file-system location, and it will upload only the ZIP archives that are currently not yet stored in the AWS [bucket].
+The **CONTAINER1**, **CONTAINER2**, etc. parameters **SHOULD** be file-system paths to one or more directories containing the ZIP archives of [zipped preservation packages]. The command will compare the current contents of each directory to the contents of the AWS [bucket] corresponding to that file-system location, and it will upload only the ZIP archives that are currently not yet stored in the AWS [bucket].
 
 Use the optional `-WhatIf` switch to perform a What-If dry run -- i.e., to show what files *would be* uploaded to cloud locations *if* you were to run the command without the `-WhatIf` switch.
+
+### Dependencies ###
+
+The `coldstorage to cloud` command relies on the `aws` CLI tool. The `AWS` setting in [`settings.json`][settings.json] specifies the directory location of the `aws` CLI executable:
+
+~~~
+{
+// ...
+"AWS": "//ADAHColdStorage/Share/Binaries/AWS-CLI",
+// ...
+}
+~~~
 
 [preservation package]: preservation-package
 [zipped preservation package]: zipped-preservation-package
