@@ -1,4 +1,4 @@
-The **settings.json** file provides configurable settings for the `coldstorage.ps1` PowerShell script. It is a plain text file with data encoded in the [JSON] data interchange format.
+The **settings.json** file provides configurable settings for the `coldstorage.ps1` PowerShell script. It is a plain text file with data encoded in the [JSON] data interchange format. You can review settings by viewing the contents of this file, or with the [`coldstorage settings`][coldstorage-settings] command.
 
 Settings in this file provide locations for external programs that the `coldstorage` script relies on to perform particular tasks, Internet addresses for important resources (like the ADPNet drop server), and descriptive data about the digital preservation repositories that the script manages.
 
