@@ -34,4 +34,7 @@ PS W:\> & coldstorage settings "Institution"
 Alabama Department of Archives and History
 ~~~
 
+### See Also ###
+* [settings.json]
+
 [settings.json]: settings.json
