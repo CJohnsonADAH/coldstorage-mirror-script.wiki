@@ -49,7 +49,7 @@ coldstorage.ps1 bag -Items \\ADAHColdStorage\Digitization\Masters\Digitized_news
 
 ### Dependencies ###
 
-The `coldstorage bag` command relies on the `bagit.py` command-line script and a Python scripting environment to run it. The `BagIt` setting in [`settings.json`] specifies the location of the `bagit.py` script; the `Python` setting specifies the location of the Python executable:
+The `coldstorage bag` command relies on the `bagit.py` command-line script and a Python scripting environment to run it. The `BagIt` setting in [`settings.json`][settings.json] specifies the location of the `bagit.py` script; the `Python` setting specifies the location of the Python executable:
 
     {
     // ...
