@@ -2,6 +2,6 @@ ADAH uses the [BagIt standard file system convention](https://en.wikipedia.org/w
 
 To enclose an existing preservation package in a Bag-It formatted bag, use:
 
-    coldstorage.ps1 bag -Items \\ADAHColdStorage\Digitization\Masters\Digitized_newspapers\Wetumpka_Herald\2009
+    coldstorage.ps1 bag -Items \\ADAHColdStorage\Digitization\Masters\Digitized_newspapers\Title\Wetumpka_Herald\2009_01_06
 
 [preservation packages]: preservation-packages
