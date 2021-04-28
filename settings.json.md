@@ -1,0 +1,30 @@
+The **settings.json** file provides configurable settings for the `coldstorage.ps1` PowerShell script. It is a plain text file with data encoded in the [JSON] data interchange format. Settings in this file provide locations for external programs that the `coldstorage` script relies on to perform particular tasks, Internet addresses for important resources (like the ADPNet drop server), and descriptive data about the digital preservation repositories that the script manages.
+
+### Example ###
+
+~~~
+PS U:\> Get-Content U:\Scripts\coldstorage-mirror-script\settings.json
+{
+        "BagIt": "//ADAHColdStorage/Share/Scripts/bagit",
+        "ClamAV": "//ADAHColdStorage/Share/Binaries/clamav-0.102.4-win-x64-portable",
+        "7za": "//ADAHColdStorage/Share/Binaries/7z-1900/x64",
+        "Python": "//ADAHColdStorage/Share/Binaries/WinPython64/python-3.9.0rc1.amd64",
+        "AWS": "//ADAHColdStorage/Share/Binaries/AWS-CLI",
+        "Institution": "Alabama Department of Archives and History",
+        "Drop-Server-SFTP": "adah@drop.adpn.org",
+        "Drop-Server-URL": "http://drop.adpn.org/drop-server/adah/drop_au_content_in_here/",
+        "ADPNet-Node": "ADAH",
+        "ADPNet-Plugin-Jar": "http://configuration.adpn.org/overhead/takeover/plugins/AuburnDirectoryPlugin.jar",
+        "ADPNet-Plugin-Package": "sftp://adpnadah.alabama.gov/cache0/adpnet-plugins/",
+        "ADPNet-Plugin-Cache": "//ADAHColdStorage/Share/ADPNet-Plugins",
+        "Lockss-Box-SFTP": "adahcoldstorage@adpnadah.alabama.gov",
+        "AU-Titles": {
+                "Digitization-Masters": {
+                        "./Q_numbers/Master/Q*": "Q-Numbers Masters: {0}//[^A-Za-z0-9]+/-/",
+                        "./Q_numbers/Altered/Q*": "Q-Numbers Altered: {0}//[^A-Za-z0-9]+/-/"
+                }
+        }
+}
+~~~
+
+[JSON]: https://en.wikipedia.org/wiki/JSON
