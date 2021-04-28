@@ -42,4 +42,4 @@ The `coldstorage to cloud` command relies on the `aws` CLI tool. The `AWS` setti
 [preservation package]: preservation-packages
 [zipped preservation package]: zipped-preservation-package
 [zipped preservation packages]: zipped-preservation-package
-[bucket]: bucket
+[bucket]: buckets
