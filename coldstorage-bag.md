@@ -65,5 +65,5 @@ The `coldstorage bag` command relies on the `bagit.py` command-line script and a
 [loose file]: loose-file
 [bundled directory]: bundled-directory
 [hardlinks]: hardlinks
-[settings.json] settings.json
+[settings.json]: settings.json
 [BagIt format]: https://en.wikipedia.org/wiki/BagIt
