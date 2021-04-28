@@ -8,7 +8,7 @@ To enclose an existing preservation package in a Bag-It formatted bag, use:
 
 ### Stages of preserving digital content: ###
 
-1. One or more files are **[bundled](bundled) into [preservation packages](preservation-packages)**.
-2. Preservation packages are **enclosed within [BagIt-formatted bags](bagged-packages)**.
-3. [Bagged packages](bagged-packages) are **provided with a manifest for packaging as a LOCKSS Archival Unit (AU)**.
-4. [Bagged packages](bagged-packages) are **compressed into zipped preservation packages**.
+1. One or more files are **[bundled](bundled)** into **[preservation packages](preservation-packages)**.
+2. Preservation packages are **enclosed** within **[BagIt-formatted bags](bagged-packages)**.
+3. [Bagged packages](bagged-packages) are **described with a manifest** for a **LOCKSS Archival Unit (AU)**.
+4. [Bagged packages](bagged-packages) are **compressed** into **zipped preservation packages**.
