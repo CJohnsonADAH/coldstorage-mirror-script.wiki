@@ -1,4 +1,4 @@
-Each [Cold Storage Repository](repository) has its own **[bucket naming convention]**, which determines how many AWS Buckets will be created and how they will be named. Bucket names can be reported using the [`coldstorage bucket`](coldstorage-bucket) command.
+Each [Cold Storage Repository](repository) has its own **bucket naming convention**, which determines how many AWS Buckets will be created and how they will be named. Bucket names can be reported using the [`coldstorage bucket`](coldstorage-bucket) command.
 
 ### ElectronicRecords Naming Convention (Electronic Records Born-Digital Materials) ###
 Buckets for `ElectronicRecords` are named based on the stage of processing which are preserved in them:
