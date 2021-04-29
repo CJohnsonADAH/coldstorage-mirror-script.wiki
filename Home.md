@@ -8,7 +8,7 @@
 
 * [`coldstorage to adpnet`](coldstorage-to-adpnet), a tool for packaging digital content as LOCKSS Archival Units (AUs) and staging it for distributed digital preservation in the ADPNet LOCKSS network.
 
-* [`coldstorage to cloud`](coldstorage-to-cloud), `coldstorage in cloud`, `coldstorage vs cloud`, `coldstorage bucket`, etc. -- tools for transmitting copies of preservation packages for long-term preservation in AWS cloud storage, using the Glacier-Deep Archive storage class.
+* [`coldstorage to cloud`](coldstorage-to-cloud), `coldstorage in cloud`, `coldstorage vs cloud`, [`coldstorage bucket`](coldstorage-bucket), etc. -- tools for transmitting copies of preservation packages for long-term preservation in AWS cloud storage, using the Glacier-Deep Archive storage class.
 
 ### I need to... ###
 * [I need to check the version of the coldstorage script that I am using][]
