@@ -2,22 +2,9 @@ Objects in AWS S3 cloud storage are organized into **Buckets**. Each Bucket is a
 
 In the ADAH digital content preservation plan, each Bucket represents a portion of our `ElectronicRecords` or `Digitization` collections. The Objects in each Bucket contain the compressed contents of a [zipped preservation package](zipped-preservation-package). Zipped preservation packages are preserved using the [S3 Glacier-Deep Archive] class.
 
-### ElectronicRecords Naming Convention (Electronic Records Born-Digital Materials) ###
-Buckets for `ElectronicRecords` are named based on the stage of processing which are preserved in them:
+Each [Cold Storage Repository](repository) has its own [bucket naming convention] which determines how many AWS Buckets will be created and how they will be named. Real-world examples of AWS bucket names include: `er-collections-unprocessed`, `er-collections-processed`, `da-masters-q-numbers-master`, `da-masters-supreme-court`, `da-masters-digitized-newspapers-title-wetumpka-herald`, etc.
 
-* `er-collections-unprocessed`
-* `er-collections-processed`
-
-### Digitization Naming Convention (Digital Assets Digitized Materials) ###
-Buckets for `Digitization` preservation packages are named based on locations within the Digital Assets preservation directory which are preserved in them:
-
-* `da-masters-digitized-newspapers-title-wetumpka-herald`
-* `da-masters-digitized-newspapers-title-wilcox-progressive-era`
-* `da-masters-q-numbers-altered`
-* `da-masters-q-numbers-master`
-* `da-masters-supreme-court`
-* `da-masters-wpa`
-* `da-masters-wwi-cards`
+[bucket naming convention]: bucket-naming-convention
 
 ### References ###
 
