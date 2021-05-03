@@ -4,7 +4,11 @@
 
 * `coldstorage bundle`, `coldstorage bag`, `coldstorage manifest`, `coldstorage zip`, etc. -- tools for organizing and packaging digital content for long-term preservation on `ADAHColdStorage` and on remote digital preservation services like [ADPNet](http://adpn.org/) and AWS S3 cloud storage.
 
+### Tools for Validating Preserved Content ###
+
 * `coldstorage check`, `coldstorage validate`, etc. -- tools for validating packaged digital content that is being preserved on the `ADAHColdStorage` server
+
+### Tools for Managing Off-Site Preservation Storage ###
 
 * [`coldstorage to adpnet`](coldstorage-to-adpnet), a tool for packaging digital content as LOCKSS Archival Units (AUs) and staging it for distributed digital preservation in the ADPNet LOCKSS network.
 
