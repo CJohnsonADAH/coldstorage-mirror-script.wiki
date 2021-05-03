@@ -1,4 +1,4 @@
-Use the **`coldstorage in cloud`** command to list the [zipped preservation packages](zipped-preservation-package) currently backed with a [Copy-3] preserved in [AWS cloud storage].
+Use the **`coldstorage in cloud`** command to **LIST** the [zipped preservation packages](zipped-preservation-package) currently backed with a [Copy-3] preserved in [AWS cloud storage].
 
 ### Usage ###
 
@@ -25,6 +25,16 @@ The `coldstorage in cloud` command relies on the `aws` CLI tool. The `AWS` setti
 // ...
 }
 ~~~
+
+### See also: ###
+
+*    [`coldstorage to cloud`](coldstorage-to-cloud) command, to **ADD** [zipped preservation packages] to [AWS cloud storage]
+*    [`coldstorage vs cloud`](coldstorage-vs-cloud) command, to **CONTRAST** local [zipped preservation packages] with [AWS cloud storage]
+
+     * to **LIST** [zipped preservation packages] preserved locally that are **NOT YET** in [AWS cloud storage]; or
+     * to **LIST** [zipped preservation packages] still in [AWS cloud storage] but **NO LONGER** preserved locally
+
+*    [`coldstorage bucket`](coldstorage bucket) command, to **REPORT** or **CREATE** [AWS buckets](buckets) for one or more [zipped preservation packages]
 
 [Copy-3]: copy-3
 [AWS cloud storage]: aws-cloud-storage
