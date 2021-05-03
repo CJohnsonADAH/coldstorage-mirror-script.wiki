@@ -43,3 +43,4 @@ The `coldstorage in cloud` command relies on the `aws` CLI tool. The `AWS` setti
 [zipped preservation package]: zipped-preservation-package
 [zipped preservation packages]: zipped-preservation-package
 [piped]: script-pipeline
+[FileInfo]: fileinfo-object
