@@ -2,9 +2,9 @@
 
 ### Notes ###
 
-* AWS cloud storage provides remote, distributed, high-reliability and high-availability locations to store [Copy-3] preservation copies of digital content.
-* Digital contents are stored in AWS cloud storage by packaging them into [zipped preservation packages] and storing a copy of the compressed ZIP archive, together with preservation meta-data, in an [S3 Bucket].
-* We use [S3 Glacier Deep Archive] storage class for very low cost, long-term data storage.
+* **Copy-3 Location.** AWS cloud storage provides remote, distributed, high-reliability and high-availability locations to store [Copy-3] preservation copies of digital content.
+* **ZIP File Packaging.** Digital contents are stored in AWS cloud storage by packaging them into [zipped preservation packages] and storing a copy of the compressed ZIP archive, together with preservation meta-data, in an [S3 Bucket].
+* **Glacier Storage.** We use [S3 Glacier Deep Archive] storage class for very low cost, long-term data storage.
 
 ### Commands ###
 
