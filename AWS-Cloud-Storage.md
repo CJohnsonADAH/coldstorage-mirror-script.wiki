@@ -6,9 +6,12 @@
 * Digital contents are stored in AWS cloud storage by packaging them into [zipped preservation packages] and storing a copy of the compressed ZIP archive, together with preservation meta-data, in an [S3 Bucket].
 * We use [S3 Glacier Deep Archive] storage class for very low cost, long-term data storage.
 
-### See also ###
+### Commands ###
+
 * [`coldstorage to cloud`][coldstorage to cloud] command
 * [`coldstorage bucket`](coldstorage-bucket) command
+
+### Concepts and Conventions ###
 * [Buckets](Buckets)
 * [Bucket naming convention](bucket-naming-convention)
 
