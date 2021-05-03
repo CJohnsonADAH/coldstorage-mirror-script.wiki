@@ -31,7 +31,7 @@ Use the optional `-WhatIf` switch to perform a What-If dry run -- i.e., to show 
 
 ### Dependencies ###
 
-The `coldstorage to cloud` command relies on the `aws` CLI tool. The `AWS` setting in [`settings.json`][settings.json] specifies the directory location of the `aws` CLI executable:
+The `coldstorage to cloud` command relies on the `aws` CLI tool. The `AWS` setting in [`settings.json`](settings.json) specifies the directory location of the `aws` CLI executable:
 
 ~~~
 {
