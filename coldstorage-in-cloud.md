@@ -34,7 +34,7 @@ The `coldstorage in cloud` command relies on the `aws` CLI tool. The `AWS` setti
      * to **LIST** [zipped preservation packages] preserved locally that are **NOT YET** in [AWS cloud storage]; or
      * to **LIST** [zipped preservation packages] still in [AWS cloud storage] but **NO LONGER** preserved locally
 
-*    [`coldstorage bucket`](coldstorage bucket) command, to **REPORT** or **CREATE** [AWS buckets](buckets) for one or more [zipped preservation packages]
+*    [`coldstorage bucket`](coldstorage-bucket) command, to **REPORT** or **CREATE** [AWS buckets](buckets) for one or more [zipped preservation packages]
 
 [Copy-3]: copy-3
 [AWS cloud storage]: aws-cloud-storage
