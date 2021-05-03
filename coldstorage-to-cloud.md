@@ -1,4 +1,4 @@
-Use the **`coldstorage to cloud`** command to upload [zipped preservation packages] to [AWS cloud storage].
+Use the **`coldstorage to cloud`** command to add [zipped preservation packages] to [AWS cloud storage] (by means of a network upload).
 
 [AWS cloud storage]: aws-cloud-storage
 
