@@ -7,7 +7,7 @@
 * We use [S3 Glacier Deep Archive] storage class for very low cost, long-term data storage.
 
 ### See also ###
-* `[coldstorage to cloud]` command
+* [`coldstorage to cloud`][coldstorage to cloud] command
 
 [coldstorage to cloud]: coldstorage-to-cloud
 [Copy-3]: copy-3
