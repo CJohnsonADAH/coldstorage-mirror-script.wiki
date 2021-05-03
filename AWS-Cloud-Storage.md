@@ -8,6 +8,7 @@
 
 ### See also ###
 * [`coldstorage to cloud`][coldstorage to cloud] command
+* [`coldstorage bucket`](coldstorage-bucket) command
 * [Buckets](Buckets)
 * [Bucket naming convention](bucket-naming-convention)
 
