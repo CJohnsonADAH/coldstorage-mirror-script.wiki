@@ -1,4 +1,4 @@
-[Preservation packages](preservation-packages) are prepared for preservation in [AWS cloud storage](aws-cloud-storage) are compressed into a ZIP archive. Filenames are based on the directory location of the preservation package on the ADAHColdStorage preservation server, with a naming convention that also preserves a timestamp  for the creation of the archive and an MD5 checksum that hashes the contents of the compressed archive.
+[Preservation packages](preservation-packages) that are prepared for preservation in [AWS cloud storage](aws-cloud-storage) are compressed into a ZIP archive. Filenames are based on the directory location of the preservation package on the ADAHColdStorage preservation server, with a naming convention that also preserves a timestamp  for the creation of the archive and an MD5 checksum that hashes the contents of the compressed archive.
 
 ### To compress a bagged preservation package into a zipped preservation package: ###
 
