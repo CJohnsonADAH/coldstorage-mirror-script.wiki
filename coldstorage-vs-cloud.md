@@ -38,6 +38,7 @@ The `coldstorage in cloud` command relies on the `aws` CLI tool. The `AWS` setti
 
 [AWS buckets]: buckets
 [AWS cloud storage]: aws-cloud-storage
+[Copy-3]: copy-3
 [preservation package]: preservation-package
 [zipped preservation package]: zipped-preservation-package
 [zipped preservation packages]: zipped-preservation-package
