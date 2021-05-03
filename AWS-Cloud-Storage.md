@@ -1,4 +1,4 @@
-***AWS Cloud Storage** refers to the [S3 cloud storage space] that ADAH purchases from [Amazon Web Services] (AWS). Digital content preserved in AWS cloud storage is stored remotely in Amazon data centers; we pay for storage monthly based on the total storage space and the retrieval services that we use. AWS cloud storage is sometimes referred to as **"S3"** or **"AWS S3"** after the name of the Amazon storage service (Simple Storage Service) that provides the object store for our content in the cloud.
+**AWS Cloud Storage** refers to the [S3 cloud storage space] that ADAH purchases from [Amazon Web Services] (AWS). Digital content preserved in AWS cloud storage is stored remotely in Amazon data centers; we pay for storage monthly based on the total storage space and the retrieval services that we use. AWS cloud storage is sometimes referred to as **"S3"** or **"AWS S3"** after the name of the Amazon storage service (Simple Storage Service) that provides the object store for our content in the cloud.
 
 ### Notes ###
 
