@@ -20,3 +20,9 @@
 
 [I need to check the version of the coldstorage script that I am using]: i-need-to-check-the-version-of-the-coldstorage-script-that-i-am-using
 [I need to link a directory of preservation packages on ADAHColdStorage to a new S3 storage bucket in AWS cloud storage]: i-need-to-link-a-directory-of-preservation-packages-on-adahcoldstorage-to-a-new-s3-storage-bucket-in-aws-cloud-storage
+
+### Special Files and Directories ###
+
+* [.coldstorage](.coldstorage) subdirectory
+* [settings.json](settings.json) script configuration file
+* [aws.json](aws.json) cloud storage configuration file
