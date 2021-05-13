@@ -8,7 +8,7 @@ coldstorage.ps1 bag [-Bundle] -Items PATH1 [PATH2]...
 
 ### Options ###
 
-* **`-Bundle`**: If you use the `-Bundle` flag, `coldstorage bag` will [bundle](bundles) the contents of the target directories as a single [preservation package](preservation-packages) before processing them into [BagIt-formatted bagged packages][bagged packages].
+* **`-Bundle`**: If you use the optional `-Bundle` flag, `coldstorage bag` will [bundle](bundles) the contents of the target directories as a single [preservation package](preservation-packages) before processing them into [BagIt-formatted bagged packages][bagged packages].
 
 #### Example: ####
 
