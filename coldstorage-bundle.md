@@ -1,6 +1,6 @@
 Use the **`coldstorage bundle`** command to [bundle](bundles) directories of digital content together into a common [preservation package](preservation-packages) that you can later process with [`coldstorage bag`](coldstorage-bag) and [`coldstorage zip`](coldstorage-zip).
 
-* **Shortcut:** If you plan to bundle a [preservation package](preservation-packages) and then [bag](bagged-preservation-package) it immediately, you can use the [`coldstorage bag -Bundle`](coldstorage-bag) command switch instead of `coldstorage bundle`. 
+* ***Shortcut:*** If you plan to bundle a [preservation package](preservation-packages) and then [bag](bagged-preservation-package) it immediately, you can use the [`coldstorage bag -Bundle`](coldstorage-bag) command switch instead of `coldstorage bundle`. 
 
 ### Usage ###
 
