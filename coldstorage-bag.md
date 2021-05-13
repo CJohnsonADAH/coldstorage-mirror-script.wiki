@@ -4,7 +4,12 @@ Use the **`coldstorage bag`** command to enclose [preservation packages] into [b
 
 ~~~
 coldstorage.ps1 bag -Items \\ADAHColdStorage\Digitization\Masters\Digitized_newspapers\Title\Wetumpka_Herald\2009_01_06
+coldstorage.ps1 bag -Bundle -Items \\ADAHColdStorage\Digitization\Masters\Digitized_newspapers\Title\Wetumpka_Herald\2009_01_06
 ~~~
+
+### Options ###
+
+* **`-Bundle`**: If you use the `-Bundle` flag, `coldstorage bag` will [bundle](bundles) the contents of the target directories as a single [preservation package](preservation-packages) before processing them into [BagIt-formatted bagged packages][bagged packages].
 
 ### Effects ###
 
