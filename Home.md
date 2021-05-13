@@ -2,7 +2,7 @@
 
 * `coldstorage mirror`, a tool for mirroring digital content from working locations to preservation locations, or from preservation locations to backup copy locations
 
-* `coldstorage bundle`, `coldstorage bag`, `coldstorage manifest`, `coldstorage zip`, etc. -- tools for organizing and packaging digital content for long-term preservation on `ADAHColdStorage` and on remote digital preservation services like [ADPNet](http://adpn.org/) and AWS S3 cloud storage.
+* `coldstorage bundle`, [`coldstorage bag`](coldstorage-bag), `coldstorage manifest`, `coldstorage zip`, etc. -- tools for organizing and packaging digital content for long-term preservation on `ADAHColdStorage` and on remote digital preservation services like [ADPNet](http://adpn.org/) and AWS S3 cloud storage.
 
 ### Tools for Validating Preserved Content ###
 
