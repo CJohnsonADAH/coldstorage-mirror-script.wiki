@@ -1,7 +1,7 @@
 When you [bag] and [zip] a [loose file] for preservation, `coldstorage.ps1` creates a **counterpart directory** that contains a reference copy of the preserved file together with [BagIt] preservation metadata. The script uses filesystem [hardlinks] to store the original and the reference copy without doubling the storage space required. Counterpart directories follow a common naming convention based on the original copy's filename and a timestamp of when it was bagged:
 
 ~~~
-PS W:\Digitization\Masters\AMG\Negatives\Master\Birmingham_News\BN0000001_BN0000500> & U:\Scripts\coldstorage-mirror-script-development\coldstorage packages -Items .\BN0000023_01.tif -Report
+PS W:\Digitization\Masters\AMG\Negatives\Master\Birmingham_News\BN0000001_BN0000500> & coldstorage packages -Items .\BN0000023_01.tif -Report
 .\BN0000023_01.tif (BAGGED), 1 file, 28.17 MiB # bag: .\BN0000023_01_tif_bagged_20210511150559
 
 PS W:\Digitization\Masters\AMG\Negatives\Master\Birmingham_News\BN0000001_BN0000500> Dir .\BN0000023_01_tif_bagged_20210511150559 -Recurse
