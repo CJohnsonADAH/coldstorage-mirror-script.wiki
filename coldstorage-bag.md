@@ -3,18 +3,20 @@ Use the **`coldstorage bag`** command to enclose [preservation packages] into [b
 ### Usage ###
 
 ~~~
-coldstorage.ps1 bag [-Bundle] -Items PATH1 [PATH2]...
+coldstorage.ps1 bag [-Bundle] -Items PATH1 [PATH2]... [-PassThru]
 ~~~
 
 ### Options ###
 
 * **`-Bundle`**: If you use the optional `-Bundle` flag, `coldstorage bag` will [bundle](bundles) the contents of the target directories as a single [preservation package](preservation-packages) before processing them into [BagIt-formatted bagged packages][bagged packages].
+* **`-PassThru`**: If you use the optional `-PassThru` flag, `coldstorage bag` will put output into the [pipeline] for each [bagged preservation package] that the command either creates or recognizes (if it was previously created). Packages in the [pipeline] can be piped to commands like `[coldstorage zip](coldstorage-zip)`
 
 #### Example: ####
 
 ~~~
 coldstorage.ps1 bag -Items \\ADAHColdStorage\Digitization\Masters\Digitized_newspapers\Title\Wetumpka_Herald\2009_01_06
 coldstorage.ps1 bag -Bundle -Items \\ADAHColdStorage\Digitization\Masters\Digitized_newspapers\Title\Wetumpka_Herald\2009_01_06
+coldstorage.ps1 bag -Items \\ADAHColdStorage\Digitization\Masters\Digitized_newspapers\Title\Wetumpka_Herald\2009_01_06 -PassThru | coldstorage.ps1 zip -Items
 ~~~
 
 ### Effects ###
@@ -71,8 +73,11 @@ The `coldstorage bag` command relies on the `bagit.py` command-line script and a
 
 `bagit.py` is available through the [bagit-python open-source software package from the Library of Congress](https://github.com/LibraryOfCongress/bagit-python). Open-source Python interpreters are available from many sources; we currently use [WinPython](https://winpython.github.io/).
 
+
+[pipeline]: pipeline
 [preservation packages]: preservation-packages
 [bagged packages]: bagged-packages
+[bagged preservation package]: bagged-packages
 [loose file]: loose-file
 [bundled directory]: bundles
 [hardlinks]: hardlinks
