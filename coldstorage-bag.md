@@ -9,7 +9,7 @@ coldstorage.ps1 bag [-Bundle] -Items PATH1 [PATH2]... [-PassThru]
 ### Options ###
 
 * **`-Bundle`**: If you use the optional `-Bundle` flag, `coldstorage bag` will [bundle](bundles) the contents of the target directories as a single [preservation package](preservation-packages) before processing them into [BagIt-formatted bagged packages][bagged packages].
-* **`-PassThru`**: If you use the optional `-PassThru` flag, `coldstorage bag` will put output into the [pipeline] for each [bagged preservation package] that the command either creates or recognizes (if it was previously created). Packages in the [pipeline] can be piped to commands like `[coldstorage zip](coldstorage-zip)`
+* **`-PassThru`**: If you use the optional `-PassThru` flag, `coldstorage bag` will put output into the [pipeline] for each [bagged preservation package] that the command either creates or recognizes (if it was previously created). Packages in the [pipeline] can be piped to commands like [`coldstorage zip`](coldstorage-zip)
 
 #### Example: ####
 
