@@ -42,12 +42,26 @@ coldstorage.ps1 packages -Items PATH1 [PATH2]... [-Recurse] [-Unbagged] [-Zipped
 
 ### Examples ###
 
+Plain-text report:
+
 ~~~
 PS C:\> & coldstorage packages -Items \\ADAHColdStorage\Digitization\Masters\AMG\Negatives\Master\Birmingham_News\BN0000001_BN0000500 -Recurse -Report
 .\BN0000023_01.tif (BAGGED), 1 file, 28.17 MiB # bag: .\BN0000023_01_tif_bagged_20210511150559
 .\BN0000075_01.tif (BAGGED), 1 file, 26.58 MiB # bag: .\BN0000075_01_tif_bagged_20210511151438
 .\BN0000075_02.tif (BAGGED), 1 file, 26.47 MiB # bag: .\BN0000075_02_tif_bagged_20210511151503
 .\BN0000075_03.tif (BAGGED), 1 file, 26.47 MiB # bag: .\BN0000075_03_tif_bagged_20210511151529
+[...]
+~~~
+
+CSV data table:
+
+~~~
+PS C:\> & coldstorage packages -Items \\ADAHColdStorage\Digitization\Masters\AMG\Negatives\Master\Birmingham_News\BN0000001_BN0000500  -Recurse -Report -Output CSV
+"Date","Name","Bag","Bagged","Files","Contents","Bytes","Size","Context"
+"05-24-2021",".\BN0000023_01.tif","BAGGED","1","1","1 file","29536524","28.17 MiB","\\ADAHColdStorage\Digitization\Masters\AMG\Negatives\Master\Birmingham_News\BN0000001_BN0000500"
+"05-24-2021",".\BN0000075_01.tif","BAGGED","1","1","1 file","27869414","26.58 MiB","\\ADAHColdStorage\Digitization\Masters\AMG\Negatives\Master\Birmingham_News\BN0000001_BN0000500"
+"05-24-2021",".\BN0000075_02.tif","BAGGED","1","1","1 file","27753192","26.47 MiB","\\ADAHColdStorage\Digitization\Masters\AMG\Negatives\Master\Birmingham_News\BN0000001_BN0000500"
+"05-24-2021",".\BN0000075_03.tif","BAGGED","1","1","1 file","27753192","26.47 MiB","\\ADAHColdStorage\Digitization\Masters\AMG\Negatives\Master\Birmingham_News\BN0000001_BN0000500"
 [...]
 ~~~
 
