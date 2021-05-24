@@ -14,9 +14,13 @@ PS G:\ADAHDATA\Digitization\Masters\AMG\Sleeves\Huntsville_Times> & coldstorage 
 
 This identifies all of the [preservation packages] in the current directory or any of its subdirectories, and passes them through the following packaging and processing steps:
 
-1. First, digital content for each of the [preservation packages] is packaged into a [bagged package] using the [`coldstorage bag`](coldstorage-bag) command. Then the completed [bagged package] is passed through the pipeline to the next step, in which...
+1.  First, digital content for each of the [preservation packages] is packaged into a [bagged package] using the [`coldstorage bag`](coldstorage-bag) command.
 
-2. Next, each [bagged package] is compressed into a [zipped preservation package] using the [`coldstorage zip`](coldstorage-zip) command. Then the completed [zipped preservation package] is passed through the pipeline to the next step, in which...
+    Then the completed [bagged package] is passed through the pipeline to the next step, in which...
+
+2. Next, each [bagged package] is compressed into a [zipped preservation package] using the [`coldstorage zip`](coldstorage-zip) command.
+
+    Then the completed [zipped preservation package] is passed through the pipeline to the next step, in which...
 
 3. Finally, each [zipped preservation package] is matched to a [bucket] based on Cold Storage [repository] and file-system location, and then transmitted to [AWS Cloud Storage], using the [`coldstorage to cloud`](coldstorage-to-cloud) command.
 
