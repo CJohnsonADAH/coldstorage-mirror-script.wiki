@@ -24,11 +24,11 @@ coldstorage.ps1 packages -Items PATH1 [PATH2]... [-Recurse] [-Unbagged] [-Zipped
 
 * **`-Output`**: Set the format for the output of `-Report`. By default, `-Report` displays information about packages in a plain-text, human readable format, with one package per line. `-Output CSV` formats the information into a CSV data table suitable for import into a spreadsheet or database. `-Output JSON` formats the information into a JSON-formatted array of hashtables, suitable for processing by JSON-aware tools.
 
-* **`-Unbagged`**: Filter the list of packages returned to include only packages that have *not* yet been bagged into [bagged packages]. (This may be useful to provide a list of action items to process with [`coldstorage bag`](coldstorage-bag).
+* **`-Unbagged`**: Filter the list of packages returned to include only packages that have *not* yet been bagged into [bagged packages]. (This may be useful to provide a list of action items to process with [`coldstorage bag`](coldstorage-bag).)
 
-* **`-Unzipped`**: Filter the list of packages returned to include only packages that have *not* yet been zipped into [zipped preervation packages]. (This may be useful to provide a list of action items to process with [`coldstorage zip`](coldstorage-zip).
+* **`-Unzipped`**: Filter the list of packages returned to include only packages that have *not* yet been zipped into [zipped preservation packages]. (This may be useful to provide a list of action items to process with [`coldstorage zip`](coldstorage-zip).)
 
-* **`-NotInCloud`**: Filter the list of packages returned to include only those packages that have *not* yet been transmitted to [AWS cloud storage](aws-cloud-storage). (This may be useful to provide a list of action items to process with [`coldstorage to cloud`](coldstorage-to-cloud).
+* **`-NotInCloud`**: Filter the list of packages returned to include only those packages that have *not* yet been transmitted to [AWS cloud storage](aws-cloud-storage). (This may be useful to provide a list of action items to process with [`coldstorage to cloud`](coldstorage-to-cloud).)
 
 [bagged packages]: bagged-packaes
 [AWS Cloud Storage]: aws-cloud-storage
