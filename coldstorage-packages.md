@@ -26,7 +26,7 @@ coldstorage.ps1 packages -Items PATH1 [PATH2]... [-Recurse] [-Unbagged] [-Zipped
 
 * **`-Unbagged`**: Filter the list of packages returned to include only packages that have *not* yet been bagged into [bagged packages]. (This may be useful to provide a list of action items to process with [`coldstorage bag`](coldstorage-bag).
 
-* **`-Unzipped**: Filter the list of packages returned to include only packages that have *not* yet been zipped into [zipped preervation packages]. (This may be useful to provide a list of action items to process with [`coldstorage zip`](coldstorage-zip).
+* **`-Unzipped`**: Filter the list of packages returned to include only packages that have *not* yet been zipped into [zipped preervation packages]. (This may be useful to provide a list of action items to process with [`coldstorage zip`](coldstorage-zip).
 
 * **`-NotInCloud`**: Filter the list of packages returned to include only those packages that have *not* yet been transmitted to [AWS cloud storage](aws-cloud-storage). (This may be useful to provide a list of action items to process with [`coldstorage to cloud`](coldstorage-to-cloud).
 
