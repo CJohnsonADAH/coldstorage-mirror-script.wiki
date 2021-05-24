@@ -33,7 +33,7 @@ Thus, the resulting filename for the ZIP file in this zipped preservation packag
 Digitization-Masters-AMG-Negatives-Master-Mobile-Press-Register-MP0000001-MP0000500-MP0000001_01_tif_bagged_20210513125140_z20210520114248_md5_c9a13fbf05767fa9c8320e8efd50e42d.zip
 ~~~
 
-[loose file]: loose-files
+[loose file]: loose-file
 [counterpart directory]: counterpart-directory
 [MD5]: md5-checksum
 [MD5 checksum]: md5-checksum
