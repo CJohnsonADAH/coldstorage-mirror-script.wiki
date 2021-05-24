@@ -1,6 +1,7 @@
 ADAH uses the [BagIt standard file system convention](https://en.wikipedia.org/wiki/BagIt) as a format for storing and transferring [preservation packages][] on the ADAHColdStorage server. Bagging preservation packages preserves checksums that allow for automatic fixity checks and validation for data transfers and for long-term preservation.
 
-[repository]: Repository
+[repository]: repository
+[counterpart directory]: counterpart-directory
 
 *    **Bagged packages have a payload of digital content.** For a [bundled directory](bundles), the digital content of the [preservation package] is located within the `data` payload directory of the BagIt-formatted directory. For a [loose file](loose-file), references to the digital content are linked to both the original location of the file, and also the `data` subdirectory of the BagIt-formatted [counterpart directory].
 
