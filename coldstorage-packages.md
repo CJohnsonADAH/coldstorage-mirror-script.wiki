@@ -39,3 +39,25 @@ coldstorage.ps1 packages -Items PATH1 [PATH2]... [-Recurse] [-Unbagged] [-Zipped
 [pipeline]: pipeline
 [CSV]: CSV
 [JSON]: JSON
+
+### Examples ###
+
+~~~
+PS C:\> & coldstorage packages -Items \\ADAHColdStorage\Digitization\Masters\AMG\Negatives\Master\Birmingham_News\BN0000001_BN0000500 -Recurse -Report
+.\BN0000023_01.tif (BAGGED), 1 file, 28.17 MiB # bag: .\BN0000023_01_tif_bagged_20210511150559
+.\BN0000075_01.tif (BAGGED), 1 file, 26.58 MiB # bag: .\BN0000075_01_tif_bagged_20210511151438
+.\BN0000075_02.tif (BAGGED), 1 file, 26.47 MiB # bag: .\BN0000075_02_tif_bagged_20210511151503
+.\BN0000075_03.tif (BAGGED), 1 file, 26.47 MiB # bag: .\BN0000075_03_tif_bagged_20210511151529
+[...]
+~~~
+
+### Dependencies ###
+The `coldstorage packages -InCloud` and `coldstorage packages -NotInCloud` modes rely on the `aws` CLI tool. The `AWS` setting in [`settings.json`](settings.json) specifies the directory location of the `aws` CLI executable:
+
+~~~
+{
+// ...
+"AWS": "//ADAHColdStorage/Share/Binaries/AWS-CLI",
+// ...
+}
+~~~
