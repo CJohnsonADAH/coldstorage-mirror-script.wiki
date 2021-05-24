@@ -1,5 +1,9 @@
 [Preservation packages](preservation-packages) that are prepared for preservation in [AWS cloud storage](aws-cloud-storage) are compressed into a ZIP archive. Filenames are based on the directory location of the preservation package on the ADAHColdStorage preservation server, with a naming convention that also preserves a timestamp for the creation of the archive and an MD5 checksum that hashes the contents of the compressed archive.
 
+*   **All zipped packages are bagged packages.** To produce a zipped preservation package, you must first process your digital content into a [bagged package] with a BagIt-formatted directory. (It is the contents of the BagIt-formatted directory that are stored in the ZIP archive file, when this is created.)
+
+*   **Zipped preservation packages have a ZIP file.** The "ZIP file" is a binary archive file in the [ZIP archive format](https://en.wikipedia.org/wiki/ZIP_(file_format)). The file contains a full copy of the digital content and preservation metadata in the [bagged package], compressed into a single file using lossless data compression. It is in a suitable format to transmit to [AWS cloud storage] or to preserve in another external data store.
+
 *   **To compress a [bagged package] into a zipped preservation package:** Use the [`coldstorage zip`](coldstorage-zip) command.
 
     *Ex.:* `coldstorage zip -Items \\ADAHColdStorage\Digitization\Masters\AMG\Negatives\Master\Birmingham_News\BN0000001_BN0000500`
@@ -7,6 +11,7 @@
 [preservation package]: preservation-packages
 [bagged package]: bagged-packages
 [Repository]: repository
+[AWS cloud storage]: aws-cloud-storage
 
 ### Naming Convention ###
 
