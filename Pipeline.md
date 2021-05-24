@@ -22,6 +22,7 @@ This identifies all of the [preservation packages] in the current directory or a
 
 In the PowerShell command-line environment, the console will display any backchannel notices or warning messages from any of the commands in the pipeline sequence, and it will display the output from the final command in the sequence, i.e., [`coldstorage to cloud`](coldstorage-to-cloud).
 
+[bagged package]: bagged-package
 [bagged packages]: bagged-package
 [preservation packages]: preservation-packages
 [zipped preservation package]: zipped-preservation-package
