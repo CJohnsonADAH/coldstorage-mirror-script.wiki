@@ -4,33 +4,29 @@ In PowerShell environments, a **pipeline** is a series of commands connected by 
 
 ### Usage ###
 
-`coldstorage.ps1` commands that support pipelining typically use the `-PassThru` switch to indicate that each processed package should be passed along to the next processing stage.
+`coldstorage.ps1` commands that support pipelining typically use the `-Items` switch to indicate accepting piped input, and the `-PassThru` switch to indicate that each processed package should be passed along to the next processing stage.
 
 ### Support ###
 
-The following `coldstorage` commands can receive piped files or preservation packages as **INPUTS**:
+The following `coldstorage` commands can receive piped files or preservation packages as **INPUTS**, and/or pass along preservation packages as **OUTPUTS** for further processing.
 
-* [`coldstorage mirror`](coldstorage-mirror)
-* [`coldstorage bundle`](coldstorage-bundle)
-* [`coldstorage bag`](coldstorage-bag)
-* [`coldstorage rebag`](coldstorage-rebag)
-* [`coldstorage unbag`](coldstorage-unbag)
-* [`coldstorage manifest`](coldstorage-manifest)
-* [`coldstorage zip`](coldstorage-zip)
-* [`coldstorage to`](coldstorage-to)
-* [`coldstorage in`](coldstorage-in)
-* [`coldstorage vs`](coldstorage-vs)
-* [`coldstorage validate`](coldstorage-validate)
-* [`coldstorage packages`](coldstorage-packages)
-* [`coldstorage bucket`](coldstorage-bucket)
-* [`coldstorage zipname`](coldstorage-zipname)
-* [`coldstorage echo`](coldstorage-echo)
-
-The following `coldstorage` commands can pass through preservation packages as **OUTPUTS** for further processing when you use the `-PassThru` switch:
-
-* [`coldstorage bag`](coldstorage-bag)
-* [`coldstorage zip`](coldstorage-zip)
-* [`coldstorage packages`](coldstorage-packages)
+Command | IN: -Items accepts piped inputs | OUT: -PassThru passes piped output
+-- | -- | --
+[`coldstorage mirror`](coldstorage-mirror) | ✔️ `-Items` | ❌
+[`coldstorage bundle`](coldstorage-bundle) | ✔️ `-Items` | ✔️ `-PassThru`
+[`coldstorage bag`](coldstorage-bag) | ✔️ `-Items` | ✔️ `-PassThru`
+[`coldstorage rebag`](coldstorage-rebag) | ✔️ `-Items` | ✔️ `-PassThru`
+[`coldstorage unbag`](coldstorage-unbag) | ✔️ `-Items` | ✔️ `-PassThru`
+[`coldstorage manifest`](coldstorage-manifest) | ✔️ `-Items` | ❌
+[`coldstorage zip`](coldstorage-zip) | ✔️ `-Items` | ✔️ `-PassThru`
+[`coldstorage to`](coldstorage-to) | ✔️ `-Items` | ❌
+[`coldstorage in`](coldstorage-in) | ✔️ `-Items` | ❌
+[`coldstorage vs`](coldstorage-vs) | ✔️ `-Items` | ❌
+[`coldstorage validate`](coldstorage-validate) | ✔️ `-Items` | ❌
+[`coldstorage packages`](coldstorage-packages) | ✔️ `-Items` | ✔️ `-PassThru`
+[`coldstorage bucket`](coldstorage-bucket) | ✔️ `-Items` | ❌ (string output)
+[`coldstorage zipname`](coldstorage-zipname) | ✔️ `-Items` | ❌ (string output)
+[`coldstorage echo`](coldstorage-echo) | ✔️ `-Items` | ❌
 
 ### Examples ###
 
