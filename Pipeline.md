@@ -9,7 +9,7 @@ In PowerShell environments, a **pipeline** is a series of commands connected by 
 ### Examples ###
 
 ~~~
-PS G:\ADAHDATA\Digitization\Masters\AMG\Sleeves\Huntsville_Times> & coldstorage bag -Items . -Recurse -PassThru | & coldstorage zip -Items -PassThru | & coldstorage to cloud -Items
+coldstorage bag -Items \\ADAHColdStorage\Digitization\Masters\AMG\Sleeves\Huntsville_Times -Recurse -PassThru | coldstorage zip -Items -PassThru | coldstorage to cloud -Items
 ~~~
 
 This identifies all of the [preservation packages] in the current directory or any of its subdirectories, and passes them through the following packaging and processing steps:
