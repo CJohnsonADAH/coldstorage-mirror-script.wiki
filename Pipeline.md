@@ -6,6 +6,23 @@ In PowerShell environments, a **pipeline** is a series of commands connected by 
 
 `coldstorage.ps1` commands that support pipelining typically use the `-PassThru` switch to indicate that each processed package should be passed along to the next processing stage.
 
+### Support ###
+
+The following `coldstorage` commands can receive piped files or preservation packages as **INPUTS**:
+
+* [`coldstorage bundle`](coldstorage-bundle)
+* [`coldstorage bag`](coldstorage-bag)
+* [`coldstorage rebag`](coldstorage-rebag)
+* [`coldstorage unbag`](coldstorage-unbag)
+* [`coldstorage manifest`](coldstorage-manifest)
+* [`coldstorage zip`](coldstorage-zip)
+* [`coldstorage to`](coldstorage-to)
+* [`coldstorage in`](coldstorage-in)
+* [`coldstorage vs`](coldstorage-vs)
+* [`coldstorage validate`](coldstorage-validate)
+* [`coldstorage bucket`](coldstorage-bucket)
+* [`coldstorage echo`](coldstorage-echo)
+
 ### Examples ###
 
 ~~~
