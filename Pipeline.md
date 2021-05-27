@@ -10,6 +10,7 @@ In PowerShell environments, a **pipeline** is a series of commands connected by 
 
 The following `coldstorage` commands can receive piped files or preservation packages as **INPUTS**:
 
+* [`coldstorage mirror`](coldstorage-mirror)
 * [`coldstorage bundle`](coldstorage-bundle)
 * [`coldstorage bag`](coldstorage-bag)
 * [`coldstorage rebag`](coldstorage-rebag)
@@ -20,8 +21,16 @@ The following `coldstorage` commands can receive piped files or preservation pac
 * [`coldstorage in`](coldstorage-in)
 * [`coldstorage vs`](coldstorage-vs)
 * [`coldstorage validate`](coldstorage-validate)
+* [`coldstorage packages`](coldstorage-packages)
 * [`coldstorage bucket`](coldstorage-bucket)
+* [`coldstorage zipname`](coldstorage-zipname)
 * [`coldstorage echo`](coldstorage-echo)
+
+The following `coldstorage` commands can pass through preservation packages as **OUTPUTS** for further processing when you use the `-PassThru` switch:
+
+* [`coldstorage bag`](coldstorage-bag)
+* [`coldstorage zip`](coldstorage-zip)
+* [`coldstorage packages`](coldstorage-packages)
 
 ### Examples ###
 
