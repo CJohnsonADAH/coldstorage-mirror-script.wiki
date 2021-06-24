@@ -26,3 +26,12 @@ The `coldstorage validate` command relies on the `bagit.py` command-line script 
 
 [preservation package]: preservation-packages
 [zipped bag]: zipped-preservation-package
+[pipeline]: pipeline
+[preservation packages]: preservation-packages
+[bagged packages]: bagged-packages
+[bagged preservation package]: bagged-packages
+[loose file]: loose-file
+[bundled directory]: bundles
+[hardlinks]: hardlinks
+[settings.json]: settings.json
+[BagIt format]: https://en.wikipedia.org/wiki/BagIt
